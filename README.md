@@ -3,7 +3,7 @@
 
 # Dr. Tobias Kilgus
 
-Research Software | Digital Research Infrastructures | AI & Deep Learning
+Research Software | Digital Research Infrastructures | Audiovisual Multimodal Research Data | AI & Deep Learning
 
 I work at the University Library of Freie Universität Berlin, focusing on the intersection of artificial intelligence, multimodal research data, and digital research infrastructures.
 
